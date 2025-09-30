@@ -1,0 +1,40 @@
+// scss/themes/_theme.scss
+@use '../abstracts/variables' as vars;
+
+.light-mode {
+  background-color: vars.$light-bg;
+  color: vars.$light-text;
+
+  .navbar {
+    background-color: vars.$light-navbar !important;
+
+    .nav-link,
+    .navbar-brand {
+      color: vars.$light-nav-link !important;
+
+      &:hover {
+        color: vars.$primary-color !important;
+      }
+    }
+  }
+
+  .card {
+    background-color: vars.$light-card;
+    color: vars.$light-text;
+  }
+
+  footer {
+    background-color: vars.$light-navbar;
+    color: vars.$light-text;
+  }
+
+  .btn-outline-light {
+    color: vars.$light-text !important;
+    border-color: vars.$light-text !important;
+
+    &:hover {
+      color: vars.$primary-color !important;
+      border-color: vars.$primary-color !important;
+    }
+  }
+}

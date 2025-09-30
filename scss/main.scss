@@ -1,0 +1,16 @@
+// scss/main.scss
+
+// 1. Variables et mixins
+@use 'abstracts/variables' as vars;
+@use 'abstracts/mixins';
+
+// 2. Thèmes (mode sombre / mode clair)
+@use 'themes/theme';
+
+// 3. Styles de base (reset, typographie, boutons généraux…)
+@use 'base/base';
+
+// 4. Composants spécifiques
+@use 'components/navbar';
+@use 'components/cards';
+@use 'components/footer';

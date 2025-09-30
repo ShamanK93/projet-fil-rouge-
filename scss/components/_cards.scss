@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as vars;
+
+.card {
+  border-radius: vars.$card-radius; // utiliser le namespace
+  overflow: hidden;
+  transition: transform 0.3s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}

@@ -1,0 +1,46 @@
+@use '../abstracts/variables' as vars;
+@use 'sass:color';
+
+body {
+  background-color: vars.$bg-color;
+  color: vars.$text-color;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+  color: vars.$primary-color;
+
+  &:hover {
+    color: color.adjust(vars.$primary-color, $lightness: 10%);
+  }
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 60vh; // limite la hauteur à 60% de la viewport
+    object-fit: cover; // garde le ratio et coupe si nécessaire
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); // overlay semi-transparent
+  }
+
+  .container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    text-align: center;
+  }
+}
+

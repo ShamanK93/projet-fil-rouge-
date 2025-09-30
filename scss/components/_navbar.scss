@@ -1,0 +1,11 @@
+.navbar {
+  background-color: $secondary-color !important;
+  @include transition(background-color);
+}
+
+body.light-mode .navbar {
+  background-color: $primary-color !important;
+  .nav-link, .navbar-brand {
+    color: #141414 !important;
+  }
+}

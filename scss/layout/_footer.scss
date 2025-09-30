@@ -1,0 +1,15 @@
+footer {
+  background-color: $secondary-color;
+  color: $text-color;
+  text-align: center;
+  padding: 2rem 0;
+  a {
+    color: $text-color;
+  }
+}
+
+body.light-mode footer {
+  background-color: $primary-color;
+  color: #141414;
+  a { color: #141414; }
+}

@@ -1,0 +1,13 @@
+.btn-outline-light {
+  border-color: $text-color;
+  color: $text-color;
+  &:hover {
+    background-color: $primary-color;
+    color: $secondary-color;
+  }
+}
+
+body.light-mode .btn-outline-light {
+  border-color: #141414;
+  color: #141414;
+}
