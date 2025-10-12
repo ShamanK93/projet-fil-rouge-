@@ -1,0 +1,34 @@
+/* Dark par défaut */
+body, .dark-mode {
+  background-color: #121212;
+  color: #fff;
+}
+
+/* Mode clair */
+.light-mode {
+  background-color: #fff;
+  color: #111; /* texte général */
+}
+
+/* Navbar en mode clair */
+.light-mode .navbar {
+  background-color: #f8f9fa !important;
+}
+
+/* Texte de la navbar en noir */
+.light-mode .navbar .navbar-brand,
+.light-mode .navbar .nav-link,
+.light-mode .navbar .dropdown-toggle {
+  color: #111 !important;
+}
+
+/* Cartes */
+.light-mode .card {
+  background-color: #fff;
+  color: #111;
+}
+
+.light-mode .card .card-title,
+.light-mode .card .card-text {
+  color: #111; /* texte des cartes */
+}
